@@ -7,8 +7,8 @@ Welcome to the 2018-web-study wiki!
 |[Myongsoo Kim](https://github.com/KImMyoungSoo)|Front-end|
 |[Hayeong.Lee](https://github.com/hy-kiera)|Design|
 |[Jinsung An](https://github.com/RDCPP)|Design|
-|[Dongcheol Park |Front-end|
-|[Yeonghoon Jung |Back-end|
+|Dongcheol Park |Front-end|
+|Yeonghoon Jung |Back-end|
 |Changsun Park|Back-end|
 
 
