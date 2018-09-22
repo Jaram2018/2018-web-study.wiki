@@ -13,6 +13,6 @@ Welcome to the 2018-web-study wiki!
 
 ## 회의록
 
-[18.09.12](https://github.com/Jaram2018/2018-web-study/wiki/18.09.12)
-[18.09.19](https://github.com/Jaram2018/2018-web-study/wiki/18.09.19)
-[임원진 측 요구사항](https://github.com/Jaram2018/2018-web-study/wiki/%EC%9E%84%EC%9B%90%EC%A7%84-%EC%B8%A1-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
+- [18.09.12](https://github.com/Jaram2018/2018-web-study/wiki/18.09.12)
+- [18.09.19](https://github.com/Jaram2018/2018-web-study/wiki/18.09.19)
+- [임원진 측 요구사항](https://github.com/Jaram2018/2018-web-study/wiki/%EC%9E%84%EC%9B%90%EC%A7%84-%EC%B8%A1-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
